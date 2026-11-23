@@ -1,0 +1,1 @@
+# hoshin_kanri_prototype
